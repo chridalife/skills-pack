@@ -2,7 +2,7 @@
 
 Every reusable skill I own, one folder per skill, each holding its own `SKILL.md`.
 
-Built from my Notion **📚 Prompt Library** (17 skills) plus one method skill from **🎬 CONTENT LAB**.
+Built from my Notion **📚 Prompt Library** (18 skills) plus one method skill from **🎬 CONTENT LAB**.
 Each `SKILL.md` keeps its own YAML frontmatter (name, description) and the full instructions.
 
 ## Skills
@@ -27,6 +27,7 @@ Each `SKILL.md` keeps its own YAML frontmatter (name, description) and the full 
 | `add-app-or-site` | ➕ Add App or Site \| Essential Apps Pack | Adds apps and websites to the right page of My Essential Apps Pack, with verified official links and no duplicates, then rebuilds TXT, PDF and Google Doc. |
 | `connect-app` | 🔗 Connect App \| Direct Link | Sends the official secure connection link for any app, then confirms the connection in one line once it is authorized. |
 | `antigravity-android-install` | 🎥 Techhelper \| YouTube (CONTENT LAB) | Installs and sets up Google Antigravity on an Android phone with the Antigem APK, including the fixes for the "App not installed" error. |
+| `files-links` | 🔗 FILES LINKS \| Clean + Unify | Finds one named Notion page, turns every raw file URL in its Files list into a short label carrying the link, mirrors the same shape in its Google Doc, then sweeps every page in the named projects for the same problem and adds the missing Files sections. |
 
 ## Notes
 
