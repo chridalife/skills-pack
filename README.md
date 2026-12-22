@@ -33,4 +33,4 @@ Each `SKILL.md` keeps its own YAML frontmatter (name, description) and the full 
 
 - Folder names are clean slugs: lowercase, hyphens, no emoji, no spaces.
 - The prompt text itself is never edited here; it stays exactly as saved in Notion and Drive.
-- The AntiGem plugin sits in `plugin/`: `manifest.json` plus `skills/*.md`, packed as `plugin/skills-pack-1.2.1.zip` (manifest version 1.2.1).
+- The AntiGem plugin sits in `plugin/`: `manifest.json` plus `skills/*.md`, packed as `plugin/skills-pack-1.2.2.zip` (manifest version 1.2.2).
